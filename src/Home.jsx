@@ -8,6 +8,8 @@ import ThemeToggle from "./components/ThemeToggle";
 import profileImage from './assets/pic.jpg';
 import emailjs from "emailjs-com";
 
+import { Github, Linkedin, Mail, Send } from 'lucide-react';
+
 
 
 // Import your data
@@ -412,9 +414,12 @@ const handleSubmit = (e) => {
               Ready to bring your vision to life? Let's create something extraordinary together.
             </p>
           </div>
+          
 
+            {/* Contact Section */}
+      
           {/* Enhanced Contact Form */}
-          <div className="relative">
+        <div className="relative">
             <div className="absolute -inset-4 bg-gradient-to-r from-cyan-600/10 to-blue-600/10 rounded-3xl blur-xl"></div>
             <form
               onSubmit={handleSubmit}
@@ -496,7 +501,8 @@ const handleSubmit = (e) => {
               </a>
             ))}
           </div>
-        </div>
+      </div>
+      
       </section>
 
       <Footer />

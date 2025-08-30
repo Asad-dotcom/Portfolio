@@ -1,4 +1,3 @@
-import ThemeToggle from "./ThemeToggle";
 import { useState, useEffect } from "react";
 
 export default function Navbar() {
@@ -114,19 +113,10 @@ export default function Navbar() {
                 <div className="absolute inset-0 rounded-xl bg-gradient-to-r from-cyan-400/0 to-purple-400/0 group-hover:from-cyan-400/10 group-hover:to-purple-400/10 blur-xl transition-all duration-300"></div>
               </a>
             ))}
-            
-            {/* Theme Toggle */}
-          
-         
           </div>
 
-          {/* Mobile Menu Button and Theme Toggle */}
-          <div className="lg:hidden flex items-center space-x-2">
-            {/* Mobile Theme Toggle */}
-            <div className="lg:hidden">
-              <ThemeToggle />
-            </div>
-            
+          {/* Mobile Menu Button */}
+          <div className="lg:hidden flex items-center">
             {/* Hamburger Menu Button */}
             <button
               onClick={() => setIsOpen(!isOpen)}
@@ -150,7 +140,7 @@ export default function Navbar() {
             ? 'opacity-100 translate-y-0 pointer-events-auto' 
             : 'opacity-0 -translate-y-4 pointer-events-none'
         }`}>
-          <div className="mx-4 mt-2 p-6 bg-fuchsia-50 backdrop-blur-xl rounded-2xl border border-purple-500/20 shadow-2xl shadow-purple-500/20">
+          <div className="mx-4 mt-2 p-6 bg-gray-900/90 backdrop-blur-xl rounded-2xl border border-purple-500/20 shadow-2xl shadow-purple-500/20">
             {/* Mobile navigation items */}
             <div className="space-y-4">
               {navItems.map((item, index) => (
@@ -178,11 +168,6 @@ export default function Navbar() {
                   </div>
                 </a>
               ))}
-            </div>
-
-            {/* Mobile theme toggle */}
-            <div className="mt-6 pt-6 border-t border-gray-700/50 flex justify-center">
-              <ThemeToggle />
             </div>
 
             {/* Mobile menu decoration */}
